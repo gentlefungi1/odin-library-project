@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Document</title>
+    </head>
+    <body>
+        <header>
+            <div>
+                <h1 id="first-h1">Book Managemnet System</h1>
+            </div>
+            <div>
+                <button id="add-button">New Book</button>
+            </div>
+        </header>
+        <section id="first-section" style="display: none">
+            <form id="book-form" action="/action_page.php">
+                <label for="title">Book Name:</label>
+                <input type="text" id="title" name="title">
+                <label for="author">Name of Author:</label>
+                <input type="text" id="author" name="author">
+                <label for="pages">Book pages:</label>
+                <input type="text" id="pages" name="pages">
+                <div class="read-option">
+                    <label for="read">Read:</label>
+                    <input type="checkbox" id="read" name="read">
+                </div>
+                <div>
+                    <input type="submit" id="submit-button" value="Add Book">
+                </div>
+            </form>
+        </section>
+        <section id="second-section">
+            
+        </section>
+
+        <script src="app.js"></script>
+    </body>
+</html>
